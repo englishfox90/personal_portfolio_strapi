@@ -21,17 +21,17 @@
     "url": "https://app.astrobin.com/about/recognition-and-feedback"
   },
   {
-    "name": "Image of the Day",
+    "name": "Daily Image",
     "slug": "astroimg-image-of-the-day",
     "issuer": "AstroImg",
     "description": "AstroImg's daily featured image.",
-    "url": "https://www.astroimg.com/explore"
+    "url": "https://www.astroimg.com/feature"
   },
   {
     "name": "Judges' Choice",
     "slug": "astroimg-judges-choice",
     "issuer": "AstroImg",
     "description": "Selected by AstroImg's panel of judges for its curated Judges' Choice collection.",
-    "url": "https://www.astroimg.com/explore"
+    "url": "https://www.astroimg.com/judgesPreferred"
   }
 ]
