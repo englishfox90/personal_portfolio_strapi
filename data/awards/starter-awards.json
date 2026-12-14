@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Image of the Day",
+    "slug": "astrobin-image-of-the-day",
+    "issuer": "AstroBin",
+    "description": "AstroBin's daily highlight (IOTD), chosen by its jury of fellow astrophotographers from recent Top Picks.",
+    "url": "https://welcome.astrobin.com/iotd"
+  },
+  {
+    "name": "Top Pick",
+    "slug": "astrobin-top-pick",
+    "issuer": "AstroBin",
+    "description": "Awarded when AstroBin's jury scores an image above the quality bar set by the community's recent work.",
+    "url": "https://app.astrobin.com/about/recognition-and-feedback"
+  },
+  {
+    "name": "Top Pick Nomination",
+    "slug": "astrobin-top-pick-nomination",
+    "issuer": "AstroBin",
+    "description": "The first stage of AstroBin's recognition process: an image put forward by reviewers for Top Pick.",
+    "url": "https://app.astrobin.com/about/recognition-and-feedback"
+  },
+  {
+    "name": "Image of the Day",
+    "slug": "astroimg-image-of-the-day",
+    "issuer": "AstroImg",
+    "description": "AstroImg's daily featured image.",
+    "url": "https://www.astroimg.com/explore"
+  },
+  {
+    "name": "Judges' Choice",
+    "slug": "astroimg-judges-choice",
+    "issuer": "AstroImg",
+    "description": "Selected by AstroImg's panel of judges for its curated Judges' Choice collection.",
+    "url": "https://www.astroimg.com/explore"
+  }
+]

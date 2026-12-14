@@ -50,6 +50,18 @@ module.exports = {
       strapi.log.error(`[observing-log] project bootstrap failed: ${(err && err.message) || err}`);
     }
 
+    // Starter award types, created only while the Award collection is empty
+    try {
+      const file = path.join(__dirname, '..', 'data', 'awards', 'starter-awards.json');
+      if (fs.existsSync(file)) {
+        const starters = JSON.parse(fs.readFileSync(file, 'utf8'));
+        const result = await strapi.service('api::award.seed').seedIfEmpty(starters);
+        if (!result.skipped) strapi.log.info(`[awards] created ${result.created} starter award(s)`);
+      }
+    } catch (err) {
+      strapi.log.error(`[awards] starter seed failed: ${(err && err.message) || err}`);
+    }
+
     // One-off history: Seestar runs imaged before the sync sent a frame count.
     // Idempotent (replaying a run adds nothing), so the file can stay until a
     // later cleanup. Runs in the background so startup and healthcheck are not held.
