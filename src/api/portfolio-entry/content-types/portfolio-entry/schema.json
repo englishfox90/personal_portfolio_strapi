@@ -79,6 +79,11 @@
       "relation": "manyToMany",
       "target": "api::imaging-project.imaging-project",
       "mappedBy": "portfolioEntries"
+    },
+    "awards": {
+      "type": "component",
+      "component": "portfolio.award-received",
+      "repeatable": true
     }
   }
 }

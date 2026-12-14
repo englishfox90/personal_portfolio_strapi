@@ -399,6 +399,21 @@ export interface PortfolioAcquisitionLocation extends Struct.ComponentSchema {
   };
 }
 
+export interface PortfolioAwardReceived extends Struct.ComponentSchema {
+  collectionName: 'components_portfolio_award_receiveds';
+  info: {
+    description: 'One award an image won: which award, a link to where it was announced, and when.';
+    displayName: 'Award Received';
+    icon: 'trophy';
+  };
+  attributes: {
+    award: Schema.Attribute.Relation<'oneToOne', 'api::award.award'>;
+    awardedOn: Schema.Attribute.Date;
+    note: Schema.Attribute.String;
+    url: Schema.Attribute.String;
+  };
+}
+
 export interface PortfolioEquipmentRig extends Struct.ComponentSchema {
   collectionName: 'components_portfolio_equipment_rigs';
   info: {
@@ -517,6 +532,7 @@ declare module '@strapi/strapi' {
       'nina-data-sync.weather-object': NinaDataSyncWeatherObject;
       'portfolio.acquisition-details': PortfolioAcquisitionDetails;
       'portfolio.acquisition-location': PortfolioAcquisitionLocation;
+      'portfolio.award-received': PortfolioAwardReceived;
       'portfolio.equipment-rig': PortfolioEquipmentRig;
       'portfolio.filter-exposure-row': PortfolioFilterExposureRow;
       'portfolio.integration-summary': PortfolioIntegrationSummary;

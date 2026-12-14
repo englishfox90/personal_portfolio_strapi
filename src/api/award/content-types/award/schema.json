@@ -1,0 +1,41 @@
+{
+  "kind": "collectionType",
+  "collectionName": "awards",
+  "info": {
+    "singularName": "award",
+    "pluralName": "awards",
+    "displayName": "Award",
+    "description": "A kind of recognition an image can receive, e.g. AstroImg Judge's Choice or AstroBin IOTD. Attach one to a portfolio entry through its awards list."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name"
+    },
+    "issuer": {
+      "type": "string"
+    },
+    "badge": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "description": {
+      "type": "text"
+    },
+    "url": {
+      "type": "string",
+      "regex": "^https://\\S+$"
+    }
+  }
+}

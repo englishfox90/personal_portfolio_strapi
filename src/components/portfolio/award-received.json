@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_portfolio_award_receiveds",
+  "info": {
+    "displayName": "Award Received",
+    "icon": "trophy",
+    "description": "One award an image won: which award, a link to where it was announced, and when."
+  },
+  "options": {},
+  "attributes": {
+    "award": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::award.award"
+    },
+    "url": {
+      "type": "string",
+      "regex": "^https://\\S+$"
+    },
+    "awardedOn": {
+      "type": "date"
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
